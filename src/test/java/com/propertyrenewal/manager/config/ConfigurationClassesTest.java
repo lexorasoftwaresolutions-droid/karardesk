@@ -1,6 +1,6 @@
 package com.propertyrenewal.manager.config;
 
-import com.propertyrenewal.manager.PropertyRenewalManagerApplication;
+import com.propertyrenewal.manager.KararDeskApplication;
 import com.propertyrenewal.manager.TestData;
 import com.propertyrenewal.manager.service.InitialSetupService;
 import org.junit.jupiter.api.Test;
@@ -61,7 +61,7 @@ class ConfigurationClassesTest {
 
     @Test
     void applicationAndAuditingAreSwitchedOn() {
-        assertThat(PropertyRenewalManagerApplication.class.isAnnotationPresent(SpringBootApplication.class)).isTrue();
+        assertThat(KararDeskApplication.class.isAnnotationPresent(SpringBootApplication.class)).isTrue();
         assertThat(JpaAuditingConfiguration.class.getAnnotation(EnableJpaAuditing.class).auditorAwareRef())
                 .isEqualTo("securityAuditorAware");
     }

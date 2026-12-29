@@ -11,10 +11,10 @@
     </parent>
 
     <groupId>com.propertyrenewal</groupId>
-    <artifactId>property-renewal-manager-api</artifactId>
+    <artifactId>karar-desk-api</artifactId>
     <version>1.0.0</version>
-    <name>property-renewal-manager-api</name>
-    <description>Back-end API for the Property Renewal Manager</description>
+    <name>karar-desk-api</name>
+    <description>Back-end API for the Karar desk</description>
 
     <properties>
         <java.version>21</java.version>

@@ -8,7 +8,7 @@ server:
 
 spring:
   application:
-    name: property-renewal-manager-api
+    name: karar-desk-api
   lifecycle:
     timeout-per-shutdown-phase: 30s
   datasource:
