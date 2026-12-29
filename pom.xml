@@ -10,7 +10,7 @@
         <relativePath/>
     </parent>
 
-    <groupId>com.propertyrenewal</groupId>
+    <groupId>com.karar.desk</groupId>
     <artifactId>karar-desk-api</artifactId>
     <version>1.0.0</version>
     <name>karar-desk-api</name>
