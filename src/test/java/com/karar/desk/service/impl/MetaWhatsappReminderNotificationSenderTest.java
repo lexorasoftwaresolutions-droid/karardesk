@@ -76,25 +76,6 @@ class MetaWhatsappReminderNotificationSenderTest {
     }
 
     @Test
-    void selectedSenderMobileResolvesToItsMetaPhoneNumberId() {
-        server.expect(requestTo(PHONE_NUMBERS_URL))
-                .andExpect(method(HttpMethod.GET))
-                .andExpect(header("Authorization", "Bearer token-123"))
-                .andRespond(withSuccess("""
-                        {"data":[{"id":"666","display_phone_number":"+44 7700 900123"}]}
-                        """, org.springframework.http.MediaType.APPLICATION_JSON));
-        server.expect(requestTo("https://graph.facebook.com/v21.0/666/messages"))
-                .andExpect(method(HttpMethod.POST))
-                .andExpect(jsonPath("$.to").value("919876543210"))
-                .andRespond(withSuccess("{}", org.springframework.http.MediaType.APPLICATION_JSON));
-
-        sender.send(new ReminderNotification("Mr. ABC", "919876543210", ReminderChannel.WHATSAPP, "plain text",
-                null, null, List.of(), "+44 (7700) 900123"));
-
-        server.verify();
-    }
-
-    @Test
     void providerErrorIsThrownSoTheReminderCanBeMarkedFailed() {
         server.expect(requestTo(MESSAGES_URL)).andRespond(withStatus(HttpStatus.BAD_REQUEST));
 

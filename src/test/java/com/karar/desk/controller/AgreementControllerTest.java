@@ -33,7 +33,7 @@ class AgreementControllerTest {
 
     private static final String RENEWAL_JSON = """
             {"clientId":1,"propertyId":5,"agreementType":"RENEWAL","renewedFromAgreementId":9,
-             "startDate":"2026-10-01","endDate":"2027-08-31","monthlyRent":16500,"securityDeposit":null,"remarks":""}
+             "startDate":"2026-10-01","endDate":"2027-08-31","monthlyRent":16500,"securityDeposit":null,"remarks":"", "tokenNo":""}
             """;
 
     @Mock

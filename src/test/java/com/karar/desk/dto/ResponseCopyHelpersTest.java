@@ -42,7 +42,7 @@ class ResponseCopyHelpersTest {
     void agreementCopyChangesOnlyTheStatus() {
         AgreementResponse original = new AgreementResponse(1L, "AG-0001", AgreementType.NEW, 2L, 3L, null,
                 LocalDate.of(2026, 1, 1), LocalDate.of(2026, 11, 30), new BigDecimal("1000"), null, null, null,
-                "creator", Instant.EPOCH, "editor", Instant.EPOCH);
+                "creator", Instant.EPOCH, "editor", Instant.EPOCH, "");
 
         AgreementResponse copy = AgreementResponse.withStatus(original, AgreementStatus.RENEWAL_DUE);
 
